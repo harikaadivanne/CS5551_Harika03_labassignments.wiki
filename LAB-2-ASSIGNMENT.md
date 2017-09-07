@@ -16,6 +16,7 @@ Wireframes:
 
 
 
+
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/LOGIN%20html.PNG)
 
 
@@ -24,3 +25,8 @@ Wireframes:
 
 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/regis%20html.png)
+
+
+
+
+8.local storage verifiation:it displays invalid credentials message when new details are inserted.
