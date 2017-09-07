@@ -11,6 +11,16 @@ Wireframes:
 5.created main page using html and css.
 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/main%20htl.png)
+
 6.on clicking login page it will direct to login page.
 
+
+
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/LOGIN%20html.PNG)
+
+
+7.on clicking to registration page i will direct to deatils page. 
+
+
+
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/regis%20html.png)
