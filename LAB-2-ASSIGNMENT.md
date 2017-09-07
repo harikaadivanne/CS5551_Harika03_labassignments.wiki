@@ -29,7 +29,7 @@ Wireframes:
 
 
 
-8.local storage verifiation:it displays invalid credentials message when new details are inserted.
+8.local storage verifiation:it displays invalid credentials message when new details are inserted and details will be saved in local storage.
 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/local%20storage.PNG)
 
