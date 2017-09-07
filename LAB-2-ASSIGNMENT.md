@@ -7,4 +7,4 @@ Wireframes:
 3.on clicking registration button it directs to registration page.
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/REG.PNG)
 4.ON Clicking submit button in login page it directs to main page where we can get traffic update.
-![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/TRAFFIC API.PNG)
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/main.PNG)
