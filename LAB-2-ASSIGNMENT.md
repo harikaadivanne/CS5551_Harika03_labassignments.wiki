@@ -35,7 +35,7 @@ Wireframes:
 
 9.On clicking submit button it directs to the application page to get details of traffic in a particular city
 
-
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/traffic.png)
 
 
 10.js lint code testing tool to check the quality of code.
