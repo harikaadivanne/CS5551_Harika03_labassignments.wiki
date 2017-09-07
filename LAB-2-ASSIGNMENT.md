@@ -32,3 +32,12 @@ Wireframes:
 8.local storage verifiation:it displays invalid credentials message when new details are inserted.
 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/local%20storage.PNG)
+
+
+
+
+
+
+10.js lint code testing tool to check the quality of code.
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/js%20home.png)
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/js%20login.png)
