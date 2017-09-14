@@ -27,3 +27,5 @@ using different tools in creatly app i have generated wireframes for login,regis
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/Login%20page.PNG)
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/REGISTERATION.PNG)
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/facebook%20page.PNG)
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/GOOGLE%20SIGN%20IN%20PAGE.PNG)
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/YOUTUBE%20CREATLY.PNG)
