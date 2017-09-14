@@ -2,6 +2,8 @@
 login page:
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/MASHUP%20LOGIN.PNG)
 registeration page:
+https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/reg%20login.PNG
+* log in using credentials.
 
 
 
