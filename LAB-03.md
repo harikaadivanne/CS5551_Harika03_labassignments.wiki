@@ -22,3 +22,5 @@ https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOC
 
 2.2 search word will be translated into selected language.
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/TRANSLATE.PNG)
+3.Application should have good UI/UX. Design a good UI using a wireframe tool.
+using different tools in creatly app i have generated wireframes for login,register and youtube pages.
