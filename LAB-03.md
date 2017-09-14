@@ -1,2 +1,12 @@
 1.Created Login and registeration  to my application using Social login by using he OAuth 2.0 Service from Social Networking Service Providers like (Facebook, Google)
 login page:
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/MASHUP%20LOGIN.PNG)
+registeration page:
+
+
+
+
+2.Client Side Mash UpCreate a Mashup application using the following Two Web Services 1.Youtube Data API2.Google Translate API or the Yandex Translate API The application should take a search keyword as input data and display top trending video for the keyword using Youtube Data API and convert the keyword text to any of the languages(Hindi/Spanish/Arabic) using the Google Translate API/Yandex Translate API.
+
+2.1 on searching with the keyboard it displays the top tranding video.
+2.2 search word will be translated into selected language.
