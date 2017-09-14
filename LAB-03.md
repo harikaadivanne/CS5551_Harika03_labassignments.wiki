@@ -4,8 +4,9 @@ login page:
 registeration page:
 https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/reg%20login.PNG
 * log in using credentials.
-https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/validation.PNG
-https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/incorrect.PNG
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/validation.PNG)
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/incorrect.PNG)
+
 
 
 
