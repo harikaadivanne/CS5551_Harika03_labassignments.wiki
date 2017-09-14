@@ -24,3 +24,6 @@ https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOC
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/TRANSLATE.PNG)
 3.Application should have good UI/UX. Design a good UI using a wireframe tool.
 using different tools in creatly app i have generated wireframes for login,register and youtube pages.
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/Login%20page.PNG)
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/REGISTERATION.PNG)
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/DOCUMENTATION/facebook%20page.PNG)
