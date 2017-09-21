@@ -22,6 +22,8 @@ on clicking to next button it directs to the home page.
 3)Create an Android Application that uses any API of choice
 created an android application using google map api.
 
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/api.png)
+
 
 *)source and documentation can be accessed through the below link.
 https://github.com/harikaadivanne/CS5551_Harika03_labassignments/tree/master/documentation
