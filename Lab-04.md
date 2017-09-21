@@ -9,6 +9,10 @@ ans)created login page using android studio.
 2)OAuth Login:Design a login through any of the OAuth 2.0 service provide d by the Social Network Service Provider like Facebook,Gmail, Twitter etc.
 ans)created an OAuth login button which directs to the corresponding account.
 
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/sign%20in.PNG)
+
+on clicking continue with google it direct to gmail account.
+
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/google.PNG)
 
 
