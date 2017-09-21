@@ -1,6 +1,6 @@
 1)Login and Registration The application must have a sign up and login page. Successful login must take the user to the application interaction page.
 ans)created login page using android studio.
-![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/signin.PNG)
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/sign%20in.PNG)
 
 *For the new user clicking on the sign up page it directs to the register page.
 
