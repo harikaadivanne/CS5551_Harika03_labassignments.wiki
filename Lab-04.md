@@ -15,4 +15,4 @@ created an android application using google map api.
 
 
 *)source and documentation can be accessed through the below link.
-![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/tree/master/documentation)
+https://github.com/harikaadivanne/CS5551_Harika03_labassignments/tree/master/documentation
