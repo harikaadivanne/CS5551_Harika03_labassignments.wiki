@@ -7,4 +7,11 @@ ans)created login page using android studio.
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/harika%20sec.PNG)
 
 2)OAuth Login:Design a login through any of the OAuth 2.0 service provide d by the Social Network Service Provider like Facebook,Gmail, Twitter etc.
-ans)created an OAuth login button which directs to the corresponding account
+ans)created an OAuth login button which directs to the corresponding account.
+
+on clicking to next button it directs to the home page.
+3)Create an Android Application that uses any API of choice
+created an android application using google map api.
+
+
+*)source and documentation can be accessed through the below link
