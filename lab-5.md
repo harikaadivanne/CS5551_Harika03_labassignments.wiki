@@ -1,7 +1,9 @@
 ASE assignment 5
 
 WIREFRAMES:
+
 *asset page 
+
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/FST%20WIREFRAME.PNG)
 
 *selecting a picture 
@@ -27,6 +29,8 @@ b.Identify the captured image using clarifai API
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/house.JPG)
 
 *accessing near by locations.
+
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/LOCATION.png)
 
 
 Source code for the assignment is available in below link.
