@@ -25,7 +25,7 @@ b.Identify the captured image using clarifai API
 
 *The details of the uploaded image will be seen.
 
-https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/upload.png
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/upload.PNG)
 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/house.JPG)
 
