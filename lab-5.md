@@ -8,7 +8,7 @@ Opening the app to select a photo from camera.
 
 
 *camera will be opening to capture an image.
-![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/camera.JPG)
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/camera.jpg)
 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/select.PNG)
 
