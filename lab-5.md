@@ -14,17 +14,11 @@ a.Image should be populated by using Camera or Gallery.
 
 choosing an image from gallery
 
-
-
-
-
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/gallery.png)
 
 
 
 b.Identify the captured image using clarifai API
-
-
-
 
 *The details of the uploaded image will be seen.
 
