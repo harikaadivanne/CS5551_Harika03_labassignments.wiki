@@ -2,9 +2,10 @@ ASE assignment 5
 
 WIREFRAMES:
 *asset page 
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/FST%20WIREFRAME.PNG)
 
 *selecting a picture 
-
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/SECOND%20WIREFRAME.PNG)
 1)Create a creative Android application for detecting captured images 
 a.Image should be populated by using Camera or Gallery.
 
