@@ -8,6 +8,8 @@ Opening the app to select a photo from camera.
 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/capture.PNG)
 
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/cam.png)
+
 
 
 
