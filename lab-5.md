@@ -7,7 +7,7 @@ Opening the app to select a photo from camera.
 
 
 *camera will be opening to capture an image.
-https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/camera.jpg
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/camera.JPG)
 
 https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/capture.PNG
 
@@ -15,4 +15,4 @@ b.Identify the captured image using clarifai API
 *The capturing image will be uploading to clarifai.
 
 *The details of the uploaded image will be seen.
-https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/house.jpg
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/house.JPG)
