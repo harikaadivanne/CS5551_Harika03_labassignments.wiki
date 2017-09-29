@@ -6,8 +6,11 @@ WIREFRAMES:
 
 *selecting a picture 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/SECOND%20WIREFRAME.PNG)
+
 1)Create a creative Android application for detecting captured images 
 a.Image should be populated by using Camera or Gallery.
+
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/UP.jpg)
 
 choosing an image from gallery
 
