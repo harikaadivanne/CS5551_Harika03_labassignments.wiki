@@ -34,8 +34,13 @@ Ionic application wire frame
 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/harika5%20.png)
 
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/stu.PNG)
+
 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/harika7.png)
+
+
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/stupi2.PNG)
 
 on clicking the restaurant name it directs to the maps page.
 
