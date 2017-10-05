@@ -31,10 +31,21 @@ Ionic application wire frame
 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/harika7.png)
 
+on clicking the restaurant name it directs to the maps page.
+
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/maps.png)
+
+
 VALIDATIONS:
 1.if username or password is not entered it displays a popup saying please enter all details.
 
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/harika3.PNG)
+
 2.If username or password is entered wrong it displays a popup saying please enter correct details.
+
+
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/harika4.PNG)
+
 
 3.if all details are given then it directs to homepage.
 
