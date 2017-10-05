@@ -5,13 +5,12 @@ Ionic application wire frame
 1.login page:
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/LOGIN%20WIREFRAME.PNG)
 
-![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/harika.PNG)
+
 
 2. registration page:
 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/REGISTERATION.PNG)
 
-![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/harika21.PNG)
 
 3.FOOD SEARCH PAGE.
 
@@ -23,9 +22,13 @@ Ionic application wire frame
 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/harika1.PNG)
 
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/harika.PNG)
+
 *New user will have the registration page
 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/harika2.PNG)
+
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/harika21.PNG)
 
 *Used food api where we need to enter place and food item , it results the list of restaurants.
 
