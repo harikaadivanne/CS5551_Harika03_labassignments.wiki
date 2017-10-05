@@ -9,6 +9,10 @@ Ionic application wire frame
 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/REGISTERATION.PNG)
 
+3.FOOD SEARCH PAGE.
+
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/3.PNG)
+
 1.Create an ionic application with a Home page having Mashup of at least Two Web Services(refer to the web services from the following link). One of them should be from the list of knowledge services and they should be different from the two services you used in your Lab 3 assignment. Application should have good UI/UX.
 
 *Created login page where user can enter username and password and directs to home page.
@@ -26,4 +30,11 @@ Ionic application wire frame
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/harika6.png)
 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/harika7.png)
+
+VALIDATIONS:
+1.if username or password is not entered it displays a popup saying please enter all details.
+
+2.If username or password is entered wrong it displays a popup saying please enter correct details.
+
+3.if all details are given then it directs to homepage.
 
