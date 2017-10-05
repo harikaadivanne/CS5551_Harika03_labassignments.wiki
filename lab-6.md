@@ -1,6 +1,6 @@
 Assignment-6
 
-Ionic application wire frame
+Ionic application wire frames
 
 1.login page:
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/LOGIN%20WIREFRAME.PNG)
