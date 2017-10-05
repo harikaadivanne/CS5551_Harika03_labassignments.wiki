@@ -5,9 +5,13 @@ Ionic application wire frame
 1.login page:
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/LOGIN%20WIREFRAME.PNG)
 
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/harika.PNG)
+
 2. registration page:
 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/REGISTERATION.PNG)
+
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/documentation/harika21.PNG)
 
 3.FOOD SEARCH PAGE.
 
