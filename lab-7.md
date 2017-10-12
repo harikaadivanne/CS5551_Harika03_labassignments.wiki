@@ -31,10 +31,22 @@ from the previous lab assignment i developed login register an food api pages in
 
 To the above application i added geolocation plugin.
 On clicking get coordinates it displays the latitude nd longitude of the location.
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%207/documentation/harika6.PNG)
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%207/documentation/harika8.PNG)
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%207/documentation/harika7.PNG)
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%207/documentation/harika9.PNG)
+
 
 On clicking view map it directs to maps and shows the location.
 
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%207/documentation/harika3.PNG)
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%207/documentation/harika1.PNG)
+
+
 Satellite view:
+
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%207/documentation/harika4.PNG)
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%207/documentation/harika2.PNG)
 
 Using Yslow the html pages are graded as follows.
 
