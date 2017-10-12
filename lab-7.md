@@ -51,7 +51,7 @@ Satellite view:
 Using Yslow the html pages are graded as follows.
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%207/documentation/har1.PNG)
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%207/documentation/har2.PNG)
-![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%207/documentation/harika5.PNG)
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%207/documentation/harika5.png)
 
 
 
