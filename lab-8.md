@@ -24,7 +24,7 @@ on clicking it displays the details and calories of the item.
 
 *Execution and script files of API.
 
-![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%208/Documentation/6.PNG)
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%208/Documentation/6.png)
 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%208/Documentation/7.PNG)
 
