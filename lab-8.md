@@ -9,3 +9,27 @@ In this i have used Knowledge search Api and nutrition api which is useful to ou
 In our project we are developing an android and web application where food will be donated to homeless people on considering nutrition analysis.
 KNOWLEDGE SEARCH API and NUTRTION API:
 Generated keys
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%208/Documentation/1.PNG)
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%208/Documentation/4.PNG)
+
+Searching the food items.
+
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%208/Documentation/3.PNG)
+
+on clicking it displays the details and calories of the item.
+
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%208/Documentation/2.PNG)
+
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%208/Documentation/5.PNG)
+
+*Execution and script files of API.
+
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%208/Documentation/6.PNG)
+
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%208/Documentation/7.PNG)
+
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%208/Documentation/8.PNG)
+
+Below links are the source and documentation links.
+https://github.com/harikaadivanne/CS5551_Harika03_labassignments/tree/master/lab%208/source
+https://github.com/harikaadivanne/CS5551_Harika03_labassignments/tree/master/lab%208/Documentation
