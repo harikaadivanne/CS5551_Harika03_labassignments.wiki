@@ -21,10 +21,15 @@ On deleting a particular person record it automatically deletes in the database 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%209/Documentation/4.jpeg)
 
 CRUD OPERATIONS:
-CREATE,READ,UPDATE and DELETE are the operations.Here in this assignment i performed the delete operation which is one of the crud operations.Crud operations can also facilitate viewing and searching information.
+CREATE,READ,UPDATE and DELETE are the operations.Here in this assignment i performed the delete and read operation from the crud operations.Crud operations can also facilitate viewing and searching information.it is to cover listing of large data sets which bring additional complexity such as pagination when the data sets are too large to hold easily in memory.
 
 Read Operation:
 Data will be inserted in the database and it can be readable.
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%209/Documentation/before%20deletion.PNG)
 Data can be deleted and the same operation can be reflected in MOngodb as follows the screen shot
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%209/Documentation/after%20deletion.PNG)
+
+Source code link:
+https://github.com/harikaadivanne/CS5551_Harika03_labassignments/tree/master/lab%209/source/nodetest1
+Documentation link:
+https://github.com/harikaadivanne/CS5551_Harika03_labassignments/tree/master/lab%209/Documentation
