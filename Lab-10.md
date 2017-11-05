@@ -2,6 +2,8 @@ ADVANCED SOFTWARE ENGINEERING
 Lab Assignment -10
 
 1)Create a rest application and deploy it on smart watch emulator.
+
+
 Android Wear Emulator helps you test all the Android Wear apps and features right on your PC without owning the physical device itself.
 Here i used Google Translator API for Android wear and i generated the keys as per the below screen shot.
 
@@ -20,7 +22,7 @@ On clicking to translate button it returns the keyword in Telugu and the word wi
 
 ![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%2010/Documentation/3.png)
 
-![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%2010/Documentation/4.png)
+![](https://github.com/harikaadivanne/CS5551_Harika03_labassignments/blob/master/lab%2010/Documentation/4.PNG)
 
 2)Create a Node JS mash up application and deploy on any of the available public cloud platforms like Heroku, AWS, Google Cloud Platform or Microsoft Azure
 Here i have chosen Heroku app to deploy my project.
